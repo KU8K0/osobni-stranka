@@ -3,7 +3,11 @@
   --bg: #ffffff;
   --text: #1a1a1a;
   --card: #f3f4f6;
+<<<<<<< HEAD
   --link: #e91e63;
+=======
+  --link: #ff9800;
+>>>>>>> feature/barvy-b
   --border: #767676;
   --card-glass: rgba(243, 244, 246, 0.8);
 }
