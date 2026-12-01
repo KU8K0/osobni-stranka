@@ -117,7 +117,13 @@ td {
 }
 
 @media (min-width: 80em) {
-  
+    main {
+    max-width: 80rem;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (prefers-color-scheme: dark) {
