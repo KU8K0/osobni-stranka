@@ -5,6 +5,7 @@
   --card: #f3f4f6;
   --link: #0b57d0;
   --border: #767676;
+  --card-glass: rgba(243, 244, 246, 0.8);
 }
 
 * {
@@ -66,7 +67,8 @@ main {
 }
 
 .card {
-  background: var(--card);
+  background: var(--card-glass);
+  backdrop-filter: blur(0.5rem);
   border-radius: 0.5rem;
   padding: 1rem;
   margin-block: 1rem;
@@ -163,6 +165,7 @@ a:hover {
     --card: #1e1e1e;
     --link: #8ab4f8;
     --border: #9a9a9a;
+    --card-glass: rgba(30, 30, 30, 0.8);
   }
 }
 
@@ -221,7 +224,10 @@ a:hover {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background: var(--card);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
