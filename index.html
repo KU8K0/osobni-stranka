@@ -3,17 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <title>Jakub Gajdošík – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Jakub Gajdošík</h1>
+    <p>Začínající herní designér se zaměřením na příběh a narativní design.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,25 +27,36 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <img src="img/img1.png" alt="Moje Foto" width="200">
+      <p>Jsem student Střední technické školy v Ječné (obor informatika) a začínající herní designér. Baví mě příběhy, narativní design a interaktivní zážitky. Mám zkušenosti s psaním herní dokumentace, tvorbou příběhů a prototypováním, k tomu 3D modelování v Blenderu a základy programování v Javě a C#.</p>
+      <p>Jsem zvídavý, pečlivý a samostatný. Rád objevuji nové výzvy a oživuji nápady prostřednictvím her.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <h3>PENDELUM – herní design dokumentace</h3>
+        <img src="img/img2.png" alt="Ukázka z design dokumentace sci-fi hry PENDELUM" width="200">
+        <p>Samostatně jsem vytvořil koncept a narativní design sci-fi hry: fiktivní svět, frakce a hlavní postavy, strukturu příběhu a základní herní mechaniky.</p>
+        <p><a href="https://github.com/KU8K0">Dokumentace PENDELUM na GitHubu</a></p>
+      </article>
+      <article class="card">
+        <h3>PENDELUM – herní prototyp</h3>
+        <img src="img/img3.png" alt="Screenshot herního prototypu PENDELUM" width="200">
+        <p>Na základě projektu PENDELUM jsem v Javě naprogramoval funkční prototyp hry se základní herní logikou, mechanikami a systémy (školní projekt).</p>
+        <p><a href="https://github.com/KU8K0">Zdrojový kód prototypu na GitHubu</a></p>
+      </article>
+      <article class="card">
+        <h3>Horská chata Vyhlídka – webová stránka</h3>
+        <img src="img/img_chata.png" alt="Dřevěná chata ve tvaru písmene A osvětlená v lese při západu slunce" width="200">
+        <p>Webová prezentace fiktivní horské chaty s provozní dobou, popisem chaty a tipem na výlet. Stránka má tmavý design se zelenými akcenty a třísloupcové rozvržení.</p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Přehled mých dovedností a jazyků</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -54,10 +64,14 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
-          </tr>
+          <tr><th scope="row">Narativní design a psaní příběhů</th><td>Praktické zkušenosti</td></tr>
+          <tr><th scope="row">Level design</th><td>Praktické zkušenosti</td></tr>
+          <tr><th scope="row">Java, C#</th><td>Základy</td></tr>
+          <tr><th scope="row">3D modelování v Blenderu</th><td>Praktické zkušenosti</td></tr>
+          <tr><th scope="row">Týmová práce, komunikace, kritické myšlení</th><td>Dobrá</td></tr>
+          <tr><th scope="row">Angličtina</th><td>Plynulá</td></tr>
+          <tr><th scope="row">Čeština, slovenština</th><td>Rodilý mluvčí</td></tr>
+          <tr><th scope="row">Švédština</th><td>Základy</td></tr>
         </tbody>
       </table>
     </section>
@@ -65,15 +79,16 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:gajdosik.jakub.2009@gmail.com">gajdosik.jakub.2009@gmail.com</a></p>
+        <p>Město: Slaný</p>
+        <p>GitHub: <a href="https://github.com/KU8K0">github.com/KU8K0</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Jakub Gajdošík</p>
   </footer>
 </body>
 </html>
