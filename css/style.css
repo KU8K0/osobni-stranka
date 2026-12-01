@@ -224,7 +224,10 @@ a:hover {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background: var(--card);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
