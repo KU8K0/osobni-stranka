@@ -4,6 +4,7 @@
   --text: #1a1a1a;
   --card: #f3f4f6;
   --link: #0b57d0;
+  --border: #767676;
 }
 
 * {
@@ -79,7 +80,7 @@ th,
 td {
   text-align: left;
   padding: 0.5rem;
-  border-bottom: 0.0625rem solid #767676;
+  border-bottom: 0.0625rem solid var(--border);
 }
 
 :focus-visible {
@@ -129,7 +130,11 @@ td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #121212;
+    --text: #f0f0f0;
+    --card: #1e1e1e;
+    --link: #8ab4f8;
+    --border: #9a9a9a;
   }
 }
 
